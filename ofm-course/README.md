@@ -18,6 +18,7 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 | `privacy-policy.html` | Starter Privacy Policy — fill in the bracketed placeholders before publishing |
 | `launch-plan-30-day.md` | Week-by-week plan from build to first 20 sales |
 | `ad-funnel-playbook.md` | **Read before running any paid ads.** Full Instagram ad + Skool funnel process, and how to keep paid ads compliant with Meta's ad policy |
+| `ad-safe-wording-guide.md` | Word-for-word swaps for ad copy/captions so Meta's automated review doesn't flag the account — what's generic-only vs what can be explicit once inside Skool |
 | `assets/images/krown-logo.jpeg` | Brand logo, used across the PDF and all HTML pages |
 
 ## Suggested order of operations
