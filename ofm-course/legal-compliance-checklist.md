@@ -8,12 +8,13 @@ This isn't optional reading — this is the difference between a real business a
 
 ## 1. Business structure
 
-- [x] Register a business entity — since this is a genuine profit-share between two people (not one person paying the other a flat fee), register a **partnership ABN** via abr.gov.au, not a sole-trader ABN. Consider a company structure later once revenue is meaningful for liability separation.
-- [ ] Register "Krown Management" as a business name with ASIC (~$44/1yr or $104/3yr), linked to the partnership ABN.
-- [ ] Open a separate **partnership** bank account under the ABN — never mix course revenue with either partner's personal spending.
+- [x] Register a business entity — running this as a **sole trader** (you), with your mate as an independent contractor rather than a partner. Reuse your existing ABN if you have one; consider a company structure later once revenue is meaningful for liability separation.
+- [ ] Register "Krown Management" as a business name with ASIC (~$44/1yr or $104/3yr), linked to your ABN.
+- [ ] Confirm your mate holds his own ABN and will quote it on invoices — without one, you're legally required to withhold 47% from what you pay him (ATO no-ABN-withholding rule).
+- [ ] Open a separate business bank account — never mix course revenue with personal spending.
 - [ ] Decide GST registration threshold (AU: mandatory once turnover > $75k/yr) and register in time.
-- [x] Put the profit split with your mate **in writing** — `profit-split-agreement.md` (60/40, him/you) also serves as the partnership agreement for ABN registration purposes.
-- [ ] Each partner declares their share of partnership profit on their individual tax return; the partnership itself lodges an informational return (no tax paid at partnership level) — confirm specifics with an accountant.
+- [x] Put the arrangement with your mate **in writing** — `profit-split-agreement.md` structures it as a service/commission agreement (60% of net revenue as his invoiced fee) rather than a partnership, so it matches the sole-trader structure.
+- [ ] You declare all course revenue as sole-trader income; his invoiced fee is a deductible business expense. Confirm this with an accountant once revenue is flowing — the fee needs to genuinely function as a service fee (no shared management/liability) to hold up as a contractor relationship rather than an unregistered partnership.
 
 ## 2. Course/product compliance
 

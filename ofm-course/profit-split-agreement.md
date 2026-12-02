@@ -1,48 +1,51 @@
-# Krown Management — Partnership & Profit-Split Agreement
+# Krown Management — Service Agreement & Revenue Split
 
-**Between:** [Your full name] ("Partner A") and [his full name] ("Partner B")
+**Between:** [Your full name], sole trader trading as Krown Management, ABN [your existing ABN] ("the Business")
+**And:** [his full name] ABN [his ABN] ("the Contractor")
 **Date:** [date signed]
-**Partnership ABN:** [ABN once registered via abr.gov.au]
 
-This document also serves as the partnership agreement for ABN registration purposes. It covers the **"Zero to Agency" course business only** (Krown Management's course/community product, operating as a partnership between Partner A and Partner B). It does **not** cover Partner B's separate OFM agency business, which operates independently with its own clients and revenue, under his own ABN — see Note at the bottom.
+This covers the **"Zero to Agency" course business only** (Krown Management's course/community product), operated as your sole trader business. It does **not** cover the Contractor's separate OFM agency business, which operates independently with its own clients, ABN, and revenue — see Note at the bottom.
 
-## 1. Profit split
-Net Course Revenue is split:
-- **Partner B (him): 60%**
-- **Partner A (you): 40%**
+## 1. Structure
+Krown Management is operated by [your name] as a sole trader. The Contractor is an independent contractor providing services to the Business, not a partner or co-owner — he has no ownership stake in the brand, Skool community, sales pages, or course content, and no liability for the Business's losses or debts.
 
-**Net Course Revenue** = gross Skool checkout revenue, minus Stripe/payment processing fees and the Skool subscription fee, for a given month.
+## 2. Services provided by the Contractor
+- Subject-matter content and real operating experience for the course
+- On-camera talent for promotional/marketing content
+- Participation in community support/Q&A as agreed in `meeting-prep-checklist.md`
 
-## 2. Roles
-- **Partner A** builds and maintains the course content, sales pages, Skool setup, legal/compliance documents, and runs the marketing/ad operations.
-- **Partner B** provides subject-matter content and real operating experience for the course, is the on-camera talent for promotional content, and participates in community support/Q&A as agreed in `meeting-prep-checklist.md`.
+## 3. Fee
+In exchange for the above, the Contractor invoices the Business monthly for a service fee calculated as:
 
-## 3. Payouts
-- Course revenue lands in: the Krown Management partnership bank account (opened under the partnership ABN)
-- Payout cadence: [e.g. monthly, by the 5th of the following month]
+> **60% of Net Course Revenue** for that month, where Net Course Revenue = gross Skool checkout revenue minus Stripe/payment processing fees and the Skool subscription fee.
+
+The Business retains the remaining 40% of Net Course Revenue.
+
+- The Contractor must hold a valid ABN and quote it on each invoice. Without a quoted ABN, the Business is required by law to withhold 47% from the payment (ATO no-ABN-withholding rule) — confirm his ABN before the first payout.
+- Invoice/payout cadence: [e.g. monthly, by the 5th of the following month]
 - Payout method: [bank transfer / other]
-- Each partner declares their 60%/40% share of partnership profit on their individual tax return; the partnership itself lodges an informational partnership tax return (no tax paid at the partnership level) — confirm this with an accountant once revenue is flowing.
 
 ## 4. Ownership
-- The Krown Management brand, Skool community, sales pages, and course content are jointly owned by both partners while this agreement is active.
-- If either partner exits, the business and its assets (brand, Skool community, hosted pages, course content) stay with **[whoever continues operating it / or: decide by mutual agreement at exit]** — fill this in now, not after a dispute.
+The Krown Management brand, Skool community, sales pages, and course content are owned solely by the Business ([your name], sole trader). The Contractor's recorded video content may continue to be used by the Business after this agreement ends, per clause 6.
 
 ## 5. Term & exit
-- Either partner may exit with [14/30] days written notice.
-- On exit, any outstanding Net Course Revenue owed is paid out within [X] days.
-- Partner B's content/likeness already published (videos, course material) may continue to be used/sold by the remaining partner unless otherwise agreed at exit — [confirm this is acceptable to both, or adjust].
+- Either party may end this agreement with [14/30] days written notice.
+- On exit, any outstanding invoiced fees are paid within [X] days.
+- The Contractor's previously published content/likeness may continue to be used/sold by the Business after exit unless otherwise agreed — [confirm this is acceptable to both, or adjust].
 
 ## 6. Disputes
-Both partners agree to resolve disagreements directly first; if unresolved, [mediation / another agreed process] before anything more formal.
+Both parties agree to resolve disagreements directly first; if unresolved, [mediation / another agreed process] before anything more formal.
 
 ---
 
 **Signed:**
 
-_______________________ (Partner A) Date: _______
+_______________________ (Business — [your name]) Date: _______
 
-_______________________ (Partner B) Date: _______
+_______________________ (Contractor — [his name]) Date: _______
 
 ---
 
-**Note on the agency business:** Partner B's OFM agency (managing his own creator clients) is a separate business from this course. This agreement does not entitle Partner A to any share of agency revenue, and nothing here changes how the agency is run. If that's not the shared understanding, say so now — it's the single most common source of disputes in arrangements like this.
+**Note on the agency business:** the Contractor's OFM agency (managing his own creator clients) is entirely separate from this agreement — this document does not touch it, and nothing here changes how he runs it. Confirm this shared understanding explicitly; it's the most common source of disputes in arrangements like this.
+
+**Note on structure:** this is drafted as a service/commission arrangement specifically to stay a sole-trader-plus-contractor relationship rather than an unregistered partnership (which would carry its own ABN/tax-return obligations regardless of paperwork). Get an accountant to glance over this once real revenue is flowing — the substance (a formula-based fee, no shared liability, no shared management) is what keeps this classification clean, not just the label.

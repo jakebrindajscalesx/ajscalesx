@@ -27,7 +27,7 @@ Keep these as **separate offers with separate pricing**, even if cross-promoted.
 
 - **Your mate:** subject-matter expert, on-camera talent, curriculum content (what actually works day to day), answers student questions / does the occasional live Q&A, lends credibility ("I run X accounts, made $Y last quarter").
 - **You:** business structure, course build, sales page, Skool setup, Instagram content system, ad/organic growth, customer support, refunds, legal paperwork, analytics.
-- **Split:** decide this explicitly before launch — e.g., 50/50 on course profit, or your mate gets a flat fee/percentage while you own the "business" (Skool, page, brand) since you're building and running it. Put it in writing (see legal-compliance-checklist.md) even though you're mates — this is exactly the kind of thing that ends friendships if it's a handshake deal and the course actually sells.
+- **Split:** agreed — you run Krown Management as sole trader and own the brand/Skool/pages; your mate invoices you (under his own ABN) a service fee of 60% of Net Course Revenue, you keep 40%. In writing in `profit-split-agreement.md` — this is exactly the kind of thing that ends friendships if it's a handshake deal and the course actually sells.
 
 ## 4. Positioning & niche-down
 
@@ -69,7 +69,7 @@ See `instagram-promo-playbook.md` for the actual content plan and `skool-setup-g
 | Item | Cost |
 |---|---|
 | Skool subscription | ~$99/mo (free 14-day trial) |
-| Business registration (partnership ABN + business name, AU) | $0-$104 |
+| Business registration (sole trader ABN, if new + business name, AU) | $0-$104 |
 | Payment processing (Stripe via Skool) | ~2.9%+30c per sale |
 | Course editing/design (Canva Pro) | $0 (free tier fine) |
 | Content filming gear | $0 — phone is enough |
