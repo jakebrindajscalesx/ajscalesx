@@ -8,10 +8,12 @@ This isn't optional reading — this is the difference between a real business a
 
 ## 1. Business structure
 
-- [ ] Register a business entity (in Australia: ABN as sole trader is enough to start; consider a company structure once revenue is meaningful for liability separation).
-- [ ] Open a separate business bank account — never mix course revenue with personal spending, makes tax time a nightmare and looks bad if ever audited.
+- [x] Register a business entity — since this is a genuine profit-share between two people (not one person paying the other a flat fee), register a **partnership ABN** via abr.gov.au, not a sole-trader ABN. Consider a company structure later once revenue is meaningful for liability separation.
+- [ ] Register "Krown Management" as a business name with ASIC (~$44/1yr or $104/3yr), linked to the partnership ABN.
+- [ ] Open a separate **partnership** bank account under the ABN — never mix course revenue with either partner's personal spending.
 - [ ] Decide GST registration threshold (AU: mandatory once turnover > $75k/yr) and register in time.
-- [ ] Put the profit split with your mate **in writing** — a simple signed agreement stating: percentage split, who owns the Skool/brand/IP if you ever part ways, what happens if one person stops contributing. A one-page doc signed by both of you is enough at this stage; doesn't need a lawyer for v1, but get one once revenue is real.
+- [x] Put the profit split with your mate **in writing** — `profit-split-agreement.md` (60/40, him/you) also serves as the partnership agreement for ABN registration purposes.
+- [ ] Each partner declares their share of partnership profit on their individual tax return; the partnership itself lodges an informational return (no tax paid at partnership level) — confirm specifics with an accountant.
 
 ## 2. Course/product compliance
 

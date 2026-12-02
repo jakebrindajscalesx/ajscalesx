@@ -69,7 +69,7 @@ See `instagram-promo-playbook.md` for the actual content plan and `skool-setup-g
 | Item | Cost |
 |---|---|
 | Skool subscription | ~$99/mo (free 14-day trial) |
-| Business registration (sole trader/ABN, if AU) | $0-$50 |
+| Business registration (partnership ABN + business name, AU) | $0-$104 |
 | Payment processing (Stripe via Skool) | ~2.9%+30c per sale |
 | Course editing/design (Canva Pro) | $0 (free tier fine) |
 | Content filming gear | $0 — phone is enough |

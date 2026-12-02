@@ -1,9 +1,10 @@
-# Krown Management — Course Profit-Split Agreement
+# Krown Management — Partnership & Profit-Split Agreement
 
 **Between:** [Your full name] ("Partner A") and [his full name] ("Partner B")
 **Date:** [date signed]
+**Partnership ABN:** [ABN once registered via abr.gov.au]
 
-This covers the **"Zero to Agency" course business only** (Krown Management's course/community product). It does **not** cover Partner B's separate OFM agency business, which operates independently with its own clients and revenue — see Note at the bottom.
+This document also serves as the partnership agreement for ABN registration purposes. It covers the **"Zero to Agency" course business only** (Krown Management's course/community product, operating as a partnership between Partner A and Partner B). It does **not** cover Partner B's separate OFM agency business, which operates independently with its own clients and revenue, under his own ABN — see Note at the bottom.
 
 ## 1. Profit split
 Net Course Revenue is split:
@@ -17,9 +18,10 @@ Net Course Revenue is split:
 - **Partner B** provides subject-matter content and real operating experience for the course, is the on-camera talent for promotional content, and participates in community support/Q&A as agreed in `meeting-prep-checklist.md`.
 
 ## 3. Payouts
-- Course revenue lands in: [business bank account — whose name is it under?]
+- Course revenue lands in: the Krown Management partnership bank account (opened under the partnership ABN)
 - Payout cadence: [e.g. monthly, by the 5th of the following month]
 - Payout method: [bank transfer / other]
+- Each partner declares their 60%/40% share of partnership profit on their individual tax return; the partnership itself lodges an informational partnership tax return (no tax paid at the partnership level) — confirm this with an accountant once revenue is flowing.
 
 ## 4. Ownership
 - The Krown Management brand, Skool community, sales pages, and course content are jointly owned by both partners while this agreement is active.
