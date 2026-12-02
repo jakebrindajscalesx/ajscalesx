@@ -8,6 +8,7 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 |---|---|
 | `business-plan.md` | The business model: roles (you vs. your mate), revenue streams, pricing rationale, costs, targets |
 | `legal-compliance-checklist.md` | **Read first.** Business setup, ad-policy safety, contract requirements, tax |
+| `profit-split-agreement.md` | The 60/40 (him/you) course profit-split agreement — fill in the bracketed terms and sign |
 | `course-content.md` | The actual course — 8 modules, full lessons, contract template. Source of truth for Skool + the PDF |
 | `course-content.pdf` | Sellable/downloadable PDF version of the course (workbook), branded with the Krown Management logo |
 | `instagram-promo-playbook.md` | 20 video hooks, content pillars, posting cadence for your mate's promo videos |
