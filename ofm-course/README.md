@@ -16,7 +16,8 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 | `sales-page-ads.html` | Generic-framed twin of the sales page for **paid Instagram ad traffic** — no OFM/OnlyFans mentions, safe destination for ad review (see `ad-funnel-playbook.md`) |
 | `terms-of-service.html` | Starter Terms of Service — fill in the bracketed placeholders before publishing |
 | `privacy-policy.html` | Starter Privacy Policy — fill in the bracketed placeholders before publishing |
-| `launch-plan-30-day.md` | Week-by-week plan from build to first 20 sales |
+| `launch-plan-30-day.md` | Week-by-week plan from build to first 20 sales (ongoing, post-launch pace) |
+| `launch-sprint-dec15.md` | **Current priority.** Compressed day-by-day plan to get the course live and sellable by Dec 15 |
 | `ad-funnel-playbook.md` | **Read before running any paid ads.** Full Instagram ad + Skool funnel process, and how to keep paid ads compliant with Meta's ad policy |
 | `ad-safe-wording-guide.md` | Word-for-word swaps for ad copy/captions so Meta's automated review doesn't flag the account — what's generic-only vs what can be explicit once inside Skool |
 | `assets/images/krown-logo.jpeg` | Brand logo, used across the PDF and all HTML pages |
