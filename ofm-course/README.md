@@ -17,6 +17,7 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 | `course-promo-scripts.md` | **Pure promo/launch scripts** — sell the course itself (origin story, objections, price/urgency, 60-sec overview) without teaching any module content. Use for the launch push |
 | `course-video-scripts.md` | **The actual Skool lesson videos** — a script per lesson across all 8 modules, with `[bracketed blanks]` for his real numbers/stories. He reviews/edits before recording |
 | `skool-setup-guide.md` | Step-by-step Skool community + course build-out |
+| `skool-bio.md` | Community "About" bio + his instructor bio for Skool — fill in his real numbers before publishing |
 | `sales-page.html` | Branded sales/landing page for **organic/bio traffic** — mentions the OFM niche directly |
 | `sales-page-ads.html` | Generic-framed twin of the sales page for **paid Instagram ad traffic** — no OFM/OnlyFans mentions, safe destination for ad review (see `ad-funnel-playbook.md`) |
 | `terms-of-service.html` | Starter Terms of Service — fill in the bracketed placeholders before publishing |
