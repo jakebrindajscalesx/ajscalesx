@@ -1,4 +1,4 @@
-# Meeting Prep — Krown Management
+# Meeting Prep — Krown Academy
 **Meeting date:** Tuesday, 1 December 2026 (business meeting with your mate)
 
 Two parts: what you need to walk out of this meeting with from him, and where things currently stand on your side.
@@ -25,7 +25,7 @@ Two parts: what you need to walk out of this meeting with from him, and where th
 - [ ] Any existing disputes or issues with a creator or platform you should know about before building public marketing around his name.
 
 ### 4. Business/legal details (needed to finish the Terms of Service + Privacy Policy, which are already built and live — just missing real info)
-- [ ] Legal business name to register under (currently using "Krown Management" everywhere).
+- [ ] Legal business name to register under (currently using "Krown Academy" everywhere).
 - [ ] Who registers the ABN — you, him, or a joint entity?
 - [ ] Support/contact email to use publicly on the site and in Skool.
 - [ ] Bank account course revenue lands in, and how/when his share gets paid out.
@@ -36,7 +36,7 @@ Two parts: what you need to walk out of this meeting with from him, and where th
 
 **Already done:**
 - [x] 8-module course curriculum written, with a contract template (`course-content.md`)
-- [x] Branded PDF workbook with the Krown Management logo (`course-content.pdf`)
+- [x] Branded PDF workbook with the Krown Academy logo (`course-content.pdf`)
 - [x] Sales page + a separate generic-framed ad-safe landing page, both live on GitHub Pages
 - [x] Terms of Service + Privacy Policy pages built (placeholders need the info from Part A.4)
 - [x] Instagram promo playbook (20 video hooks) + full ad/funnel playbook written

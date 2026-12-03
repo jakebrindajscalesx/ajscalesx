@@ -1,13 +1,13 @@
-# Krown Management — Service Agreement & Revenue Split
+# Krown Academy — Service Agreement & Revenue Split
 
-**Between:** [Your full name], sole trader trading as Krown Management, ABN [your existing ABN] ("the Business")
+**Between:** [Your full name], sole trader trading as Krown Academy, ABN [your existing ABN] ("the Business")
 **And:** [his full name] ABN [his ABN] ("the Contractor")
 **Date:** [date signed]
 
-This covers the **"Zero to Agency" course business only** (Krown Management's course/community product), operated as your sole trader business. It does **not** cover the Contractor's separate OFM agency business, which operates independently with its own clients, ABN, and revenue — see Note at the bottom.
+This covers the **"Zero to Agency" course business only** (Krown Academy's course/community product), operated as your sole trader business. It does **not** cover the Contractor's separate OFM agency business, which operates independently with its own clients, ABN, and revenue — see Note at the bottom.
 
 ## 1. Structure
-Krown Management is operated by [your name] as a sole trader. The Contractor is an independent contractor providing services to the Business, not a partner or co-owner — he has no ownership stake in the brand, Skool community, sales pages, or course content, and no liability for the Business's losses or debts.
+Krown Academy is operated by [your name] as a sole trader. The Contractor is an independent contractor providing services to the Business, not a partner or co-owner — he has no ownership stake in the brand, Skool community, sales pages, or course content, and no liability for the Business's losses or debts.
 
 ## 2. Services provided by the Contractor
 - Subject-matter content and real operating experience for the course
@@ -26,7 +26,7 @@ The Business retains the remaining 40% of Net Course Revenue.
 - Payout method: [bank transfer / other]
 
 ## 4. Ownership
-The Krown Management brand, Skool community, sales pages, and course content are owned solely by the Business ([your name], sole trader). The Contractor's recorded video content may continue to be used by the Business after this agreement ends, per clause 6.
+The Krown Academy brand, Skool community, sales pages, and course content are owned solely by the Business ([your name], sole trader). The Contractor's recorded video content may continue to be used by the Business after this agreement ends, per clause 6.
 
 ## 5. Term & exit
 - Either party may end this agreement with [14/30] days written notice.

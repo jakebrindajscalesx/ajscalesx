@@ -1,4 +1,4 @@
-# Skool Bios — Krown Management
+# Skool Bios — Krown Academy
 
 Placeholders in `[brackets]` need his real numbers before this goes live — don't publish with the brackets still in.
 
@@ -6,11 +6,11 @@ Placeholders in `[brackets]` need his real numbers before this goes live — don
 
 ## Community "About" bio (Skool community description)
 
-> **Krown Management — Zero to Agency**
+> **Krown Academy — Zero to Agency**
 >
 > Learn how to build and run a real OnlyFans management agency, taught by someone who actually does it.
 >
-> [His name] manages [X] creator accounts generating a combined [$X]/month, and built Krown Management from a single client with zero experience and zero following.
+> [His name] manages [X] creator accounts generating a combined [$X]/month, and built Krown Academy from a single client with zero experience and zero following.
 >
 > Inside, you'll get the exact systems: signing your first client, growth marketing, chatting and monetization, contracts and pricing, the tools to run multiple accounts, and how to scale a team — all in 8 structured modules, plus a downloadable PDF workbook and a contract template you can start using immediately.
 >
@@ -20,15 +20,15 @@ Placeholders in `[brackets]` need his real numbers before this goes live — don
 
 ## Instructor bio (his personal Skool profile / "About the creator")
 
-> **[His name]** is the founder of Krown Management, an OnlyFans management agency currently managing [X] creator accounts with combined monthly revenue of [$X]. He built the business from his first signed client with no prior agency experience and no existing audience — just a clear offer and a willingness to prove himself. He now teaches the exact systems, contracts, and growth strategy he uses daily inside Zero to Agency.
+> **[His name]** is the founder of Krown Academy, an OnlyFans management agency currently managing [X] creator accounts with combined monthly revenue of [$X]. He built the business from his first signed client with no prior agency experience and no existing audience — just a clear offer and a willingness to prove himself. He now teaches the exact systems, contracts, and growth strategy he uses daily inside Zero to Agency.
 
 ## Short version (if Skool caps bio length)
 
-> Founder of Krown Management, managing [X] creator accounts at [$X]/month combined. Built from zero experience and zero audience to a real agency business — now teaching the exact system inside Zero to Agency.
+> Founder of Krown Academy, managing [X] creator accounts at [$X]/month combined. Built from zero experience and zero audience to a real agency business — now teaching the exact system inside Zero to Agency.
 
 ## Personal bio — under 150 characters
 
-> Founder of Krown Management. Manage [X] creator accounts, $[X]K/mo combined. Teaching the real system inside Zero to Agency.
+> Founder of Krown Academy. Manage [X] creator accounts, $[X]K/mo combined. Teaching the real system inside Zero to Agency.
 
 124 characters with placeholders as shown — still has room once real numbers go in (e.g. "12" and "45K" are shorter than "[X]"). Keep it under 150 after filling in.
 

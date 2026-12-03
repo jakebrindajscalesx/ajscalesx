@@ -9,7 +9,7 @@ Scripts for the actual paid course videos (inside Skool, not Instagram). These a
 ## Welcome video (before Module 1)
 
 **Script:**
-"Hey, welcome to Zero to Agency. I'm [his name], and I've been running [Krown Management / his agency name] for [X years/months], managing [X] creator accounts right now. This course is everything I actually do — not theory, not recycled content, the real process. Eight modules, each one short and to the point, plus a PDF workbook and a contract template you can start using immediately. Go through them in order the first time — they build on each other. Let's get into Module 1."
+"Hey, welcome to Zero to Agency. I'm [his name], and I've been running [Krown Academy / his agency name] for [X years/months], managing [X] creator accounts right now. This course is everything I actually do — not theory, not recycled content, the real process. Eight modules, each one short and to the point, plus a PDF workbook and a contract template you can start using immediately. Go through them in order the first time — they build on each other. Let's get into Module 1."
 
 **Estimated length:** ~45-60 sec
 

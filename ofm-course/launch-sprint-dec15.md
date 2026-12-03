@@ -30,7 +30,7 @@ The two real bottlenecks, start both **today**, not later:
 - [ ] Test-buy the course yourself with a real card, confirm delivery works end to end
 - [ ] Copy the real Skool checkout URL → send to me, I wire it into both hosted sales pages same day
 - [ ] Set up Linktree, button → Skool URL
-- [ ] Update Instagram bio to Krown Management branding + Linktree link
+- [ ] Update Instagram bio to Krown Academy branding + Linktree link
 
 ## Day 8-11 — Tue 9 – Fri 12 Dec
 - [ ] Film and post daily (compressed warm-up — normally 2 weeks, here it's 4 days, so cadence is tighter): hooks 1-8 from `instagram-promo-playbook.md`, no hard offer yet, pure credibility/education content

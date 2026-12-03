@@ -9,7 +9,7 @@ This isn't optional reading — this is the difference between a real business a
 ## 1. Business structure
 
 - [x] Register a business entity — running this as a **sole trader** (you), with your mate as an independent contractor rather than a partner. Reuse your existing ABN if you have one; consider a company structure later once revenue is meaningful for liability separation.
-- [ ] Register "Krown Management" as a business name with ASIC (~$44/1yr or $104/3yr), linked to your ABN.
+- [ ] Register "Krown Academy" as a business name with ASIC (~$44/1yr or $104/3yr), linked to your ABN.
 - [ ] Confirm your mate holds his own ABN and will quote it on invoices — without one, you're legally required to withhold 47% from what you pay him (ATO no-ABN-withholding rule).
 - [ ] Open a separate business bank account — never mix course revenue with personal spending.
 - [ ] Decide GST registration threshold (AU: mandatory once turnover > $75k/yr) and register in time.

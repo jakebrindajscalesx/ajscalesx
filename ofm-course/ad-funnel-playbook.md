@@ -26,14 +26,14 @@ Start at "Safest" for the first 2-4 weeks (matches `launch-plan-30-day.md`), the
 
 ## Part 1 — Skool setup (the destination)
 
-1. Create the Skool community (see `skool-setup-guide.md` for full detail). Name it **Krown Management** — a business/education name, nothing adult-adjacent.
+1. Create the Skool community (see `skool-setup-guide.md` for full detail). Name it **Krown Academy** — a business/education name, nothing adult-adjacent.
 2. Connect Stripe under Skool's payment settings — this is what actually processes the $97 charge.
 3. Set the community to **Paid**, **one-time payment**, $97.
 4. Build the 8 course modules from `course-content.md`.
 5. Publish `terms-of-service.html` and `privacy-policy.html` (once you've filled in the placeholders) somewhere linkable — either host them via GitHub Pages (see below) or paste the text into Skool's own about/terms section.
 6. Test the full checkout yourself with a real card before sending any traffic to it.
 
-**Your Skool community URL** (e.g. `skool.com/krown-management`) is the final destination every link in this playbook points to.
+**Your Skool community URL** (e.g. `skool.com/krown-academy`) is the final destination every link in this playbook points to.
 
 ---
 
@@ -53,8 +53,8 @@ This already exists as `sales-page-ads.html` — use its URL as the destination 
 
 ## Part 3 — Meta Ads Manager setup (once you're ready for paid)
 
-1. **Business Manager**: create one at business.facebook.com under the Krown Management name, with a real business email (not a personal Gmail).
-2. **Facebook Page**: required to run Instagram ads — create a Krown Management Page even if you mainly post on Instagram; link the Instagram account to it.
+1. **Business Manager**: create one at business.facebook.com under the Krown Academy name, with a real business email (not a personal Gmail).
+2. **Facebook Page**: required to run Instagram ads — create a Krown Academy Page even if you mainly post on Instagram; link the Instagram account to it.
 3. **Ad account**: add a payment method (card). Start with a *separate* ad account if possible rather than one tied to years of unrelated personal activity — cleaner signal for reviewers.
 4. **Domain verification** (optional but recommended): verify the domain your landing page lives on inside Business Manager — adds legitimacy signal.
 5. **Pixel**: install the Meta Pixel on the ad-safe landing page (not required to start, but needed later for retargeting/lookalike audiences).

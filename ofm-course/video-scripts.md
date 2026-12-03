@@ -1,4 +1,4 @@
-# Marketing Plan & Video Scripts — Krown Management
+# Marketing Plan & Video Scripts — Krown Academy
 
 For him to film from directly. Word-for-word scripts, ad-safe wording throughout (no platform names, no niche-specific terms that trip Meta's review — see `ad-safe-wording-guide.md`).
 

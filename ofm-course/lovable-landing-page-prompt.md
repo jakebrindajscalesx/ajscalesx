@@ -1,4 +1,4 @@
-# Lovable Prompt — Krown Management Landing Page
+# Lovable Prompt — Krown Academy Landing Page
 
 Paste the block below into Lovable as-is. Swap `[SKOOL_CHECKOUT_URL]` for the real Skool link once it exists, and upload `assets/images/krown-logo.jpeg` as the logo once you're in the editor.
 
@@ -8,7 +8,7 @@ Paste the block below into Lovable as-is. Swap `[SKOOL_CHECKOUT_URL]` for the re
 
 ```
 Build a single-page, high-converting sales landing page for an online course called
-"Zero to Agency" by Krown Management. The course teaches people how to build and run an
+"Zero to Agency" by Krown Academy. The course teaches people how to build and run an
 OnlyFans management agency (signing creators, growth marketing, chatting/monetization,
 contracts, scaling a team). Price is $97 one-time (anchored against a $197 "regular"
 price), sold via a Skool community checkout.
@@ -26,8 +26,8 @@ BRAND / VISUAL DIRECTION
 PAGE SECTIONS (in order)
 
 1. HERO
-   - Logo placeholder at top (crown icon + "KROWN MANAGEMENT" wordmark)
-   - Eyebrow tag: "Krown Management Presents"
+   - Logo placeholder at top (crown icon + "KROWN ACADEMY" wordmark)
+   - Eyebrow tag: "Krown Academy Presents"
    - Headline: "Zero to Agency — the OFM business blueprint."
    - Subhead: "Learn to build and run a subscription-platform management agency:
      signing creators, growth marketing, chatting & monetization, contracts, and scaling
@@ -68,7 +68,7 @@ PAGE SECTIONS (in order)
    not recycled theory."
 
 4. INSTRUCTOR CREDIBILITY
-   - Short bio block: "Founder of Krown Management, managing [X] creator accounts with
+   - Short bio block: "Founder of Krown Academy, managing [X] creator accounts with
      combined monthly revenue of [$X]. Built from zero experience and zero audience to a
      real agency business — now teaching the exact system inside Zero to Agency."
    - Leave a placeholder image area for his photo.
@@ -102,7 +102,7 @@ PAGE SECTIONS (in order)
      instructor's own experience and are not typical or promised outcomes for every
      student. Must be 18+. This course does not involve or depict adult content."
    - Footer links: "Terms of Service" and "Privacy Policy" (placeholder links), and
-     "© Krown Management. All rights reserved."
+     "© Krown Academy. All rights reserved."
 
 CONVERSION / UX REQUIREMENTS
 - Sticky header or sticky bottom CTA bar on mobile that stays visible as the user

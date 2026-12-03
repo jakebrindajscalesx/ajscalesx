@@ -1,4 +1,4 @@
-# Course Promo Scripts — Krown Management
+# Course Promo Scripts — Krown Academy
 
 Pure promotional/launch videos for the course offer itself. These sell the idea that the course exists and is worth buying — they deliberately do **not** teach any tactic, number, or system from inside the modules (that stays inside the paywall). Use these for the launch push; keep the tactical/educational scripts (`video-scripts.md`, 1-18) for the organic warm-up phase.
 

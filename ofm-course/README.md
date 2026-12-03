@@ -1,6 +1,6 @@
-# Krown Management — "Zero to Agency" Course
+# Krown Academy — "Zero to Agency" Course
 
-Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans Management) agency business model, sold via Instagram organic content into a Skool community, under the **Krown Management** brand.
+Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans Management) agency business model, sold via Instagram organic content into a Skool community, under the **Krown Academy** brand.
 
 ## Files
 
@@ -11,7 +11,7 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 | `profit-split-agreement.md` | The 60/40 (him/you) course profit-split agreement — fill in the bracketed terms and sign |
 | `content-brief-for-him.md` | Ready-to-send message: first-week video hooks + filming rules + what's needed from him for the real course/landing-page content |
 | `course-content.md` | The actual course — 8 modules, full lessons, contract template. Source of truth for Skool + the PDF |
-| `course-content.pdf` | Sellable/downloadable PDF version of the course (workbook), branded with the Krown Management logo |
+| `course-content.pdf` | Sellable/downloadable PDF version of the course (workbook), branded with the Krown Academy logo |
 | `instagram-promo-playbook.md` | 20 video hooks, content pillars, posting cadence for your mate's promo videos |
 | `video-scripts.md` | **Full word-for-word scripts** for all 20 educational/credibility videos (hook + body + CTA), ad-safe wording, organized by week — teaches real tactics, use for the organic warm-up |
 | `course-promo-scripts.md` | **Pure promo/launch scripts** — sell the course itself (origin story, objections, price/urgency, 60-sec overview) without teaching any module content. Use for the launch push |
@@ -33,7 +33,7 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 
 1. Read `legal-compliance-checklist.md` and `business-plan.md` — sort out the entity + split agreement with your mate before anything else.
 2. Fill in the placeholders in `terms-of-service.html` and `privacy-policy.html` (business name/ABN, support email, jurisdiction).
-3. Set up Skool per `skool-setup-guide.md`, pasting in `course-content.md`, and upload the Krown Management logo as the community icon.
+3. Set up Skool per `skool-setup-guide.md`, pasting in `course-content.md`, and upload the Krown Academy logo as the community icon.
 4. Generate/attach `course-content.pdf` as the downloadable workbook.
 5. Adapt `sales-page.html` copy into the Skool community page (or host it separately and link out), and host `terms-of-service.html`/`privacy-policy.html` alongside it.
 6. Start filming with `instagram-promo-playbook.md` and run the organic funnel first (30-day plan).

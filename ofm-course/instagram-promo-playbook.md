@@ -70,7 +70,7 @@ Keep captions short. The video does the work; the caption reinforces + links.
 ## Bio setup
 
 ```
-[Mate's name] | Krown Management
+[Mate's name] | Krown Academy
 I manage [X] accounts → $[Y]/mo combined
 Teaching the exact system 👇
 [Linktree/Skool link]

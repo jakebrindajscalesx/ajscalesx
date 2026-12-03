@@ -27,7 +27,7 @@ Keep these as **separate offers with separate pricing**, even if cross-promoted.
 
 - **Your mate:** subject-matter expert, on-camera talent, curriculum content (what actually works day to day), answers student questions / does the occasional live Q&A, lends credibility ("I run X accounts, made $Y last quarter").
 - **You:** business structure, course build, sales page, Skool setup, Instagram content system, ad/organic growth, customer support, refunds, legal paperwork, analytics.
-- **Split:** agreed — you run Krown Management as sole trader and own the brand/Skool/pages; your mate invoices you (under his own ABN) a service fee of 60% of Net Course Revenue, you keep 40%. In writing in `profit-split-agreement.md` — this is exactly the kind of thing that ends friendships if it's a handshake deal and the course actually sells.
+- **Split:** agreed — you run Krown Academy as sole trader and own the brand/Skool/pages; your mate invoices you (under his own ABN) a service fee of 60% of Net Course Revenue, you keep 40%. In writing in `profit-split-agreement.md` — this is exactly the kind of thing that ends friendships if it's a handshake deal and the course actually sells.
 
 ## 4. Positioning & niche-down
 
