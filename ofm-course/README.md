@@ -13,7 +13,8 @@ Everything needed to launch a low-ticket ($97) course teaching the OFM (OnlyFans
 | `course-content.md` | The actual course — 8 modules, full lessons, contract template. Source of truth for Skool + the PDF |
 | `course-content.pdf` | Sellable/downloadable PDF version of the course (workbook), branded with the Krown Management logo |
 | `instagram-promo-playbook.md` | 20 video hooks, content pillars, posting cadence for your mate's promo videos |
-| `video-scripts.md` | **Full word-for-word scripts** for all 20 videos (hook + body + CTA), ad-safe wording, organized by week — send this straight to him |
+| `video-scripts.md` | **Full word-for-word scripts** for all 20 educational/credibility videos (hook + body + CTA), ad-safe wording, organized by week — teaches real tactics, use for the organic warm-up |
+| `course-promo-scripts.md` | **Pure promo/launch scripts** — sell the course itself (origin story, objections, price/urgency, 60-sec overview) without teaching any module content. Use for the launch push |
 | `skool-setup-guide.md` | Step-by-step Skool community + course build-out |
 | `sales-page.html` | Branded sales/landing page for **organic/bio traffic** — mentions the OFM niche directly |
 | `sales-page-ads.html` | Generic-framed twin of the sales page for **paid Instagram ad traffic** — no OFM/OnlyFans mentions, safe destination for ad review (see `ad-funnel-playbook.md`) |
