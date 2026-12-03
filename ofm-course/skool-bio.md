@@ -26,6 +26,12 @@ Placeholders in `[brackets]` need his real numbers before this goes live — don
 
 > Founder of Krown Management, managing [X] creator accounts at [$X]/month combined. Built from zero experience and zero audience to a real agency business — now teaching the exact system inside Zero to Agency.
 
+## Personal bio — under 150 characters
+
+> Founder of Krown Management. Manage [X] creator accounts, $[X]K/mo combined. Teaching the real system inside Zero to Agency.
+
+124 characters with placeholders as shown — still has room once real numbers go in (e.g. "12" and "45K" are shorter than "[X]"). Keep it under 150 after filling in.
+
 ---
 
 Once he sends real numbers (per `content-brief-for-him.md`), send them back here and I'll drop them straight into these bios.
