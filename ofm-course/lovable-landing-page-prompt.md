@@ -1,17 +1,23 @@
-# Lovable Prompt — Krown Academy Landing Page
+# Lovable Prompt — Krown Academy Landing Page (Ad-Safe)
 
 Paste the block below into Lovable as-is. Swap `[SKOOL_CHECKOUT_URL]` for the real Skool link once it exists, and upload `assets/images/krown-logo.jpeg` as the logo once you're in the editor.
 
-**Note on wording:** this prompt uses the direct/explicit version (names OnlyFans/OFM) — fine for a standalone website people reach organically or via a direct link. If you plan to run **paid Meta/Instagram ads** straight to this page, swap the copy for the generic wording in `ad-safe-wording-guide.md` instead (or build a second ad-safe version), since Meta's ad review scans the destination page.
+**This is the ad-safe version** — since this page will be the destination for paid Meta/Instagram ads, it uses generic wording throughout (no "OnlyFans," no "OFM," no niche-specific terms), matching `sales-page-ads.html` and the rules in `ad-safe-wording-guide.md`. Meta's ad review scans the destination page itself, not just the ad creative, so this page has to stay generic even though the actual course content behind the Skool paywall is fully explicit.
 
 ---
 
 ```
 Build a single-page, high-converting sales landing page for an online course called
-"Zero to Agency" by Krown Academy. The course teaches people how to build and run an
-OnlyFans management agency (signing creators, growth marketing, chatting/monetization,
-contracts, scaling a team). Price is $97 one-time (anchored against a $197 "regular"
-price), sold via a Skool community checkout.
+"Zero to Agency" by Krown Academy. The course teaches people how to build and run a
+digital talent/creator management agency (signing clients, growth marketing, client
+communication and monetization strategy, contracts, scaling a team). Price is $97
+one-time (anchored against a $197 "regular" price), sold via a Skool community checkout.
+
+IMPORTANT WORDING RULE: this page will be the destination for paid Meta/Instagram ads,
+so it must never mention OnlyFans, OFM, "chatting," "PPV," or any specific subscription
+platform by name. Describe everything at the level of a generic digital agency / talent
+management business — "clients," "accounts," "client communication," "monetization
+strategy." Nothing on this page should reveal the specific niche.
 
 BRAND / VISUAL DIRECTION
 - Premium, minimal, black-and-off-white palette with a brass/gold accent — think modern
@@ -28,19 +34,19 @@ PAGE SECTIONS (in order)
 1. HERO
    - Logo placeholder at top (crown icon + "KROWN ACADEMY" wordmark)
    - Eyebrow tag: "Krown Academy Presents"
-   - Headline: "Zero to Agency — the OFM business blueprint."
-   - Subhead: "Learn to build and run a subscription-platform management agency:
-     signing creators, growth marketing, chatting & monetization, contracts, and scaling
-     a team. Taught by someone actually running accounts, not a reseller."
+   - Headline: "The Digital Agency Blueprint — build a talent management business."
+   - Subhead: "Learn to build and run an online creator/talent management agency:
+     signing clients, growth marketing, client communication strategy, contracts, and
+     scaling a team. Taught by someone actually running the business, not a reseller."
    - Primary CTA button: "Get the course — $97" (links to [SKOOL_CHECKOUT_URL])
    - Secondary ghost-style link: "See what's inside" (scrolls to curriculum section)
    - Small trust line under the buttons: "One-time payment · Instant access on Skool ·
      7-day refund"
 
 2. WHO THIS IS FOR (3-column card grid)
-   - "Aspiring agency owners" — want to start managing creators but don't know where to
-     begin: finding clients, pricing, contracts.
-   - "Existing managers" — already chatting or growing one account, want a repeatable
+   - "Aspiring agency owners" — want to start managing online talent but don't know
+     where to begin: finding clients, pricing, contracts.
+   - "Existing managers" — already working with one client and want a repeatable
      system to scale to more.
    - "Side-hustlers" — want a low-capital service business they can run from a phone and
      a laptop.
@@ -48,27 +54,27 @@ PAGE SECTIONS (in order)
      need to be a creator, show your face, or make any content yourself."
 
 3. CURRICULUM (numbered list/accordion, 8 items)
-   1. Understanding the OFM Business Model — how agencies make money, realistic
+   1. Understanding the Agency Business Model — how agencies make money, realistic
       economics, where to specialize first.
-   2. Finding & Signing Your First Creator — where to look, running a discovery call,
+   2. Finding & Signing Your First Client — where to look, running a discovery call,
       structuring your first offer.
    3. Content Strategy & Growth Marketing — the funnel, posting cadence,
       cross-promotion, the metrics that matter.
-   4. Chatting & Monetization — PPV strategy, shift structure, setting clear boundaries
-      with creators.
+   4. Client Communication & Monetization Strategy — messaging strategy, offer timing,
+      and setting clear boundaries with clients.
    5. Contracts, Pricing & Getting Paid — what every contract needs, payment cadence,
       handling disputes before they start.
    6. Tools & Systems — the stack to run this without chaos: scheduling, tracking,
       documentation.
-   7. Scaling: Hiring a Team — when and how to hire your first chatter, managing
-      multiple accounts at once.
+   7. Scaling: Hiring a Team — when and how to hire your first team member, managing
+      multiple clients at once.
    8. Longevity: Legal, Reputation & Staying in Business — compliance basics, reputation
       as strategy, your 90-day action plan.
    Section lead-in: "8 modules, straight from real day-to-day operating experience —
    not recycled theory."
 
 4. INSTRUCTOR CREDIBILITY
-   - Short bio block: "Founder of Krown Academy, managing [X] creator accounts with
+   - Short bio block: "Founder of Krown Academy, managing [X] client accounts with
      combined monthly revenue of [$X]. Built from zero experience and zero audience to a
      real agency business — now teaching the exact system inside Zero to Agency."
    - Leave a placeholder image area for his photo.
