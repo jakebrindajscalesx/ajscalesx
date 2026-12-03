@@ -123,6 +123,34 @@ CONVERSION / UX REQUIREMENTS
 - Accessible contrast ratios — CTA buttons are solid black on white (or white on black
   in dark mode), never a mid-gray button that fails contrast.
 
+ANIMATION / MOTION DESIGN
+Subtle and premium throughout — nothing bouncy, cartoonish, or distracting. Motion should
+feel like a high-end editorial site, not a template. Respect `prefers-reduced-motion`:
+disable or shorten every animation below for users who have it set.
+- Hero entrance: on page load, headline, subhead, trust line, and CTA buttons fade in
+  with a small upward slide (16-20px), staggered about 80-100ms apart, 500-600ms
+  ease-out each — the page should feel like it's settling into place, not popping.
+- Scroll reveals: every section (Who It's For cards, curriculum items, FAQ items,
+  pricing card) fades up (20-24px translate, 450ms ease-out) the first time it enters
+  the viewport, using an intersection observer so it only plays once per element.
+  Stagger child items (the 3 cards, the 8 curriculum rows, the FAQ entries) by 60-90ms
+  each for a cascading reveal rather than everything appearing at once.
+- Buttons: on hover, lift 2px with a soft shadow deepening (150-200ms ease), and a
+  slight scale-down (0.97) on active/press for tactile feedback. No color change beyond
+  the monochrome inversion already specified.
+- Sticky mobile CTA bar: slides up from off-screen with a fade (250ms ease-out) once the
+  user scrolls past the hero, and slides back down if they scroll back to the very top.
+- Curriculum/FAQ accordions: smooth height/opacity transition on expand (300ms
+  cubic-bezier(0.4,0,0.2,1)), with the chevron/plus icon rotating 180deg in sync.
+- Pricing card: the primary CTA button has a slow, subtle breathing effect — box-shadow
+  gently pulsing every 2.5-3s — just enough to draw the eye without feeling like a
+  flashing ad. Keep it understated; it should read as "alive," not "urgent."
+- Numbers in the Instructor Credibility section ([X] client accounts, $[X] combined
+  revenue) count up from 0 to their final value over about 1.2s when that section first
+  scrolls into view.
+- Smooth scroll behavior for the "See what's inside" anchor link and any other in-page
+  jump links.
+
 TECHNICAL
 - Single responsive page, no login/auth needed.
 - All CTA buttons point to the same external URL: [SKOOL_CHECKOUT_URL]
