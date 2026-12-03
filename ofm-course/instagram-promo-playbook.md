@@ -20,24 +20,26 @@ Ratio: roughly 60% education/proof, 30% behind-the-scenes, 10% direct offer.
 
 ## 20 video hooks (ready to film)
 
-1. "I manage OnlyFans accounts for a living — here's what that actually means."
+Corrected to ad-safe wording per `ad-safe-wording-guide.md` — full word-for-word scripts for all 20 are in `video-scripts.md`.
+
+1. "I manage creator accounts on subscription platforms for a living — here's what that actually means."
 2. "You don't need to show your face or make content to make money in this industry."
-3. "Here's the exact revenue split most OF agencies run."
+3. "Here's the exact revenue split most agencies in this space run."
 4. "The #1 reason new managers fail in this business (it's not what you think)."
 5. "How I found my first client with zero followers and zero experience."
-6. "What a 'chatting shift' actually looks like."
+6. "What managing client communication for one of these accounts actually looks like."
 7. "3 numbers I check every single day for every account I manage."
 8. "The contract clause that saves you from getting burned."
-9. "Why I turned down a creator who wanted me to break the platform's rules."
+9. "Why I turned down a client who wanted me to break the platform's rules."
 10. "How much an agency actually makes per account (real numbers)."
 11. "The biggest myth about this industry, debunked."
 12. "How I structure a 50/50 vs 70/30 deal — and when each makes sense."
-13. "What I look for before signing a new creator."
+13. "What I look for before signing a new client."
 14. "The system that lets me manage multiple accounts without losing my mind."
-15. "How to hire your first chatter (and what to pay them)."
+15. "How to hire your first team member (and what to pay them)."
 16. "What nobody tells you about scaling past one account."
 17. "The exact questions I ask on a discovery call."
-18. "Reacting to DMs asking 'how do I get into OFM.'"
+18. "Reacting to DMs asking how to get into this industry."
 19. "Why I built a course instead of just taking on more clients."
 20. "Everything in my course, in 60 seconds." (offer/CTA video)
 

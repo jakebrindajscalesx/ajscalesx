@@ -6,15 +6,15 @@ Ready-to-send message covering exactly what's needed for the first batch of vide
 
 Hey [mate] — here's exactly what I need from you to get the videos and the course content moving:
 
-**VIDEOS (film this week — phone's fine, vertical/9:16, just need clear audio, under 60 sec each, talk straight to camera):**
-1. "I manage OnlyFans accounts for a living — here's what that actually means."
+**VIDEOS (film this week — phone's fine, vertical/9:16, just need clear audio, under 60 sec each, talk straight to camera). Full word-for-word scripts for these are in `video-scripts.md` — read straight off them if that's easier than working from a one-liner:**
+1. "I manage creator accounts on subscription platforms for a living — here's what that actually means."
 2. "You don't need to show your face or make content to make money in this industry."
-3. "Here's the exact revenue split most OF agencies run."
+3. "Here's the exact revenue split most agencies in this space run."
 4. "How I found my first client with zero followers and zero experience."
-5. "What a 'chatting shift' actually looks like."
+5. "What managing client communication for one of these accounts actually looks like."
 6. "3 numbers I check every single day for every account I manage."
 7. "The contract clause that saves you from getting burned."
-8. "Why I turned down a creator who wanted me to break the platform's rules."
+8. "Why I turned down a client who wanted me to break the platform's rules."
 
 **Filming rules (important — don't skip these):**
 - Never say "OnlyFans" or name any platform on camera — say "the platform" or "subscription platform" instead
