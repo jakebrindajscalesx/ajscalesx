@@ -20,14 +20,19 @@ management business — "clients," "accounts," "client communication," "monetiza
 strategy." Nothing on this page should reveal the specific niche.
 
 BRAND / VISUAL DIRECTION
-- Premium, minimal, black-and-off-white palette with a brass/gold accent — think modern
-  luxury/talent-agency aesthetic, not flashy or "guru" styled.
-- Colors: background #f4f3f0 (off-white), text #1c1c1c (near-black), accent/CTA color
-  #a9803f (brass gold), borders #e2e0da. Support a dark mode using #141311 background,
-  #f2f0ea text, same gold accent.
-- Clean sans-serif typography, generous whitespace, rounded-but-subtle corners (4-8px),
-  no gradients or neon colors.
-- Mobile-first responsive, single clear CTA color used consistently throughout.
+- Premium, minimal, strict black-and-white palette — no color accent anywhere. Think
+  high-end editorial/luxury-consultancy aesthetic, not flashy or "guru" styled. Every
+  visual distinction comes from contrast, weight, and spacing, never color.
+- Colors (light mode): background #ffffff (pure white), text #0a0a0a (near-black),
+  muted/secondary text #6e6e6e (mid gray), borders #e5e5e5 (light gray). CTA buttons are
+  solid black (#0a0a0a) with white text, no hover color shift beyond a subtle opacity or
+  lift effect.
+- Colors (dark mode): fully inverted — background #0a0a0a, text #f5f5f5, muted text
+  #a3a3a3, borders #2a2a2a. CTA buttons are solid white (#f5f5f5) with black text.
+- Clean sans-serif typography, generous whitespace, sharp-to-minimal corners (0-4px, not
+  heavily rounded), no gradients, no colored accents, no neon.
+- Mobile-first responsive. Strict black/white consistency throughout — no secondary
+  accent color anywhere on the page.
 
 PAGE SECTIONS (in order)
 
@@ -115,8 +120,8 @@ CONVERSION / UX REQUIREMENTS
   scrolls, always linking to [SKOOL_CHECKOUT_URL].
 - Every major section should reinforce the same single CTA — no competing actions.
 - Fast-loading, no autoplay video/audio, no popups or exit-intent modals.
-- Accessible contrast ratios (the gold accent is for buttons/highlights only, never
-  body text on the off-white background).
+- Accessible contrast ratios — CTA buttons are solid black on white (or white on black
+  in dark mode), never a mid-gray button that fails contrast.
 
 TECHNICAL
 - Single responsive page, no login/auth needed.
