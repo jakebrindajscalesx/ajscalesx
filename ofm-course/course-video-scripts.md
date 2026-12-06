@@ -6,6 +6,35 @@ Scripts for the actual paid course videos (inside Skool, not Instagram). These a
 
 ---
 
+## Recording setup — everything else he needs
+
+### Equipment (no need to buy anything)
+- **Camera:** phone is genuinely fine — same as the Instagram videos. A laptop webcam works too if he'd rather sit at a desk for these (they're longer and more instructional than the Instagram clips).
+- **Audio:** phone's built-in mic is fine in a quiet room. If there's an echo (tiled/empty room), recording in a smaller carpeted room or adding a blanket/soft furnishing nearby fixes most of it.
+- **Lighting:** face a window, or sit facing a lamp — avoid having the light source behind him.
+- **Screen recording (for any lesson shown as slides instead of talking head):** Loom (free tier covers this easily) or the built-in screen recorder on Mac/Windows. No paid software needed.
+
+### Talking head vs. slides — which lessons need which
+Most lessons work fine as straight talking-head, matching the Instagram format he's already comfortable with. A few lessons are easier to follow with something on screen instead of just a voice — for those, either build a one-slide Canva graphic (free) with the key bullet points, or just screen-share the actual resource while talking over it:
+
+| Module | Lesson | Show on screen | Why |
+|---|---|---|---|
+| 1 | 1.3 — The realistic economics | A simple slide with the $ breakdown numbers | Numbers land better seen, not just heard |
+| 3 | 3.4 — Analytics to track | The weekly tracking sheet (his real one, or the template) | Shows exactly what "tracking" looks like in practice |
+| 5 | 5.1 — What every contract needs | The actual contract template (from `course-content.md` appendix) | Students should see the real document, not just hear a list |
+| 6 | 6.1 / 6.2 — Core stack & documentation | His actual tool stack and a "creator playbook" doc example | Concrete beats abstract here |
+| 8 | 8.1 — Compliance basics | The legal compliance checklist | Reinforces this is a real document to actually use, not just a warning |
+
+Every other lesson is fine as plain talking-head — don't over-produce this, the value is the content, not the editing.
+
+### Simple recording workflow
+1. Record one lesson at a time (per the filming notes at the bottom of this doc) — much easier to re-shoot a single flubbed lesson than a whole module.
+2. No editing required beyond trimming dead air at the start/end — CapCut (free) handles that in under a minute per clip if needed.
+3. Upload each lesson as its own video inside the matching Skool module (see `skool-setup-guide.md` for the classroom structure — one section per module, lessons as separate videos within it).
+4. Attach the relevant resource (contract template, tracking sheet, etc.) as a downloadable file on that lesson, not just shown on screen — students should be able to actually use it, not just watch it.
+
+---
+
 ## Welcome video (before Module 1)
 
 **Script:**
